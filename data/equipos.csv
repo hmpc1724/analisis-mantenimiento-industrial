@@ -1,0 +1,11 @@
+id_equipo,nombre_equipo,area,criticidad,horas_programadas,costo_hora_paro
+EQ-01,Compresor Principal Atlas,Servicios Generales,A,3600,4500.0
+EQ-02,Cuarto Frío #1,Refrigeración,A,4320,6200.0
+EQ-03,Empacadora Automática L1,Empaque,A,3200,3800.0
+EQ-04,Banda Transportadora Principal,Producción,B,3200,2100.0
+EQ-05,Caldera Vapor 150HP,Servicios Generales,A,3600,5000.0
+EQ-06,Selladora Térmica L2,Empaque,B,3200,1900.0
+EQ-07,Montacargas Eléctrico #2,Almacén,B,2400,950.0
+EQ-08,Chiller Proceso #2,Refrigeración,A,4320,4800.0
+EQ-09,Bomba Centrífuga Agua Helada,Servicios Generales,C,3600,800.0
+EQ-10,Tablero Eléctrico General,Subestación,A,4320,7500.0

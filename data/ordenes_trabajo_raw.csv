@@ -1,0 +1,184 @@
+id_ot,id_equipo,fecha_inicio_paro,fecha_fin_paro,horas_paro,tipo_mantenimiento,modo_falla,costo_refacciones,costo_mano_obra,tecnico,estado
+5001,EQ-10,2026-11-16 17:00,2026-11-16 18:00,1.0,Predictivo,Inspección / Termografía,0.0,500.0,Téc. Morales,Cerrada
+5002,EQ-05,2026-08-24 16:00,2026-08-24 20:24,4.4,Preventivo,Rutina Programada,853.28,1760.0,Téc. López,Cerrada
+5003,EQ-04,2026-09-22 13:00,2026-09-22 22:30,9.5,Correctivo,Sobrecalentamiento,8505.83,4454.26,Téc. López,Cerrada
+5004,EQ-05,2026-10-06 13:00,2026-10-06 19:48,6.8,Correctivo,Sobrecalentamiento,14079.31,3913.61,Ing. Ramírez,Cerrada
+5005,EQ-06,2026-10-03 17:00,2026-10-03 18:00,1.0,Preventivo,Rutina Programada,2631.88,400.0,Téc. Morales,Cerrada
+5006,EQ-05,2026-08-08 18:00,2026-08-09 04:06,10.1,Correctivo,Lubricación Deficiente,15526.55,7261.14,Téc. López,Cerrada
+5007,EQ-03,2026-12-22 06:00,2026-12-22 10:18,4.3,Preventivo,Rutina Programada,837.41,1720.0,Ing. Castro,Cerrada
+5008,EQ-02,2026-12-04 20:00,2026-12-04 23:48,3.8,Preventivo,Rutina Programada,1105.14,1520.0,Ing. Castro,Cerrada
+5009,EQ-03,2026-08-08 15:00,2026-08-08 20:42,5.7,Correctivo,Falla Eléctrica,2230.71,3506.07,Téc. Morales,Cerrada
+5010,EQ-05,2026-09-22 08:00,2026-09-22 10:00,2.0,Preventivo,Rutina Programada,1154.56,800.0,Téc. López,Cerrada
+5011,EQ-04,2026-12-15 11:00,2026-12-15 12:42,1.7,Correctivo,Lubricación Deficiente,8041.87,1077.63,Téc. López,Cerrada
+5012,EQ-04,2026-10-29 12:00,2026-10-29 14:54,2.9,Preventivo,Rutina Programada,,1160.0,Téc. López,En Proceso
+5013,EQ-06,2026-10-12 18:00,2026-10-12 21:12,3.2,Preventivo,Rutina Programada,3282.1,1280.0,Ing. Ramírez,Cerrada
+5014,EQ-03,2026-10-03 06:00,2026-10-03 13:06,7.1,Correctivo,Lubricación Deficiente,4701.54,4624.84,Téc. Morales,Cerrada
+5015,EQ-03,2026-11-20 16:00,2026-11-20 21:18,5.3,Correctivo,Fuga / Sello,13911.6,2767.75,Téc. López,Cerrada
+5016,EQ-01,2026-11-26 16:00,2026-11-27 02:42,10.7,Correctivo,Sobrecalentamiento,8786.36,4980.72,Ing. Ramírez,Cerrada
+5017,EQ-08,2026-12-06 07:00,2026-12-06 07:30,0.5,Predictivo,Inspección / Termografía,0.0,250.0,Téc. Morales,Cerrada
+5018,EQ-08,2026-12-10 07:00,2026-12-10 08:06,1.1,Preventivo,Rutina Programada,3732.17,440.0,Ing. Ramírez,Cerrada
+5019,EQ-10,2026-09-25 22:00,2026-09-25 23:12,1.2,Predictivo,Inspección / Termografía,0.0,600.0,Ing. Castro,Cerrada
+5020,EQ-02,2026-08-31 17:00,2026-08-31 21:12,4.2,Correctivo,Sensor / Instrumentación,2862.51,2182.75,Téc. Morales,Cerrada
+5021,EQ-08,2026-08-18 22:00,2026-08-19 11:18,13.3,Correctivo,Lubricación Deficiente,10043.73,6889.87,Téc. López,En Proceso
+5022,EQ-09,2026-11-25 21:00,2026-11-25 22:24,1.4,Predictivo,Inspección / Termografía,0.0,700.0,Ing. Castro,En Proceso
+5023,EQ-10,2026-12-04 08:00,2026-12-04 12:30,4.5,Preventivo,Rutina Programada,2050.49,1800.0,Téc. López,Cerrada
+5024,EQ-09,2026-07-25 15:00,2026-07-25 20:06,5.1,Correctivo,Desgaste Mecánico,13712.0,2889.28,Téc. López,Cerrada
+5025,EQ-01,2026-10-08 13:00,2026-10-08 20:24,7.4,Correctivo,Desgaste Mecánico,8257.97,4658.2,Téc. Morales,Cerrada
+5025,EQ-01,2026-10-08 13:00,2026-10-08 20:24,7.4,Correctivo,Desgaste Mecánico,8257.97,4658.2,Téc. Morales,Cerrada
+5026,EQ-05,2026-08-18 16:00,2026-08-18 19:42,3.7,Preventivo,Rutina Programada,1406.46,1480.0,Ing. Castro,Cerrada
+5027,EQ-03,2026-12-17 17:00,2026-12-18 04:12,11.2,Correctivo,Sobrecalentamiento,11875.66,8331.66,Téc. López,Cerrada
+5028,EQ-02,2026-07-06 17:00,2026-07-07 00:30,7.5,Correctivo,Falla Eléctrica,15942.78,4239.66,Ing. Castro,Cerrada
+5029,EQ-03,2026-10-09 09:00,2026-10-09 13:12,4.2,Preventivo,Rutina Programada,1270.82,1680.0,Ing. Castro,Cerrada
+5030,EQ-05,2026-08-24 15:00,2026-08-25 03:12,12.2,Correctivo,Desgaste Mecánico,14311.08,7379.78,Ing. Castro,Cerrada
+5031,EQ-09,2026-11-13 09:00,2026-11-13 19:24,10.4,Correctivo,Falla Eléctrica,14212.63,6208.5,Téc. López,Cerrada
+5032,EQ-03,2026-10-31 13:00,2026-11-01 00:12,11.2,Correctivo,Sobrecalentamiento,14049.7,6345.68,Ing. Ramírez,Cerrada
+5033,EQ-08,2026-09-27 18:00,2026-09-27 21:36,3.6,Correctivo,Falla Eléctrica,10797.09,1872.38,Ing. Castro,En Proceso
+5034,EQ-07,2026-12-25 07:00,2026-12-25 09:18,2.3,Preventivo,Rutina Programada,3605.46,920.0,Téc. Morales,Cerrada
+5035,EQ-09,2026-09-12 22:00,2026-09-13 06:36,8.6,Correctivo,Lubricación Deficiente,18152.64,5295.07,Téc. Morales,Cerrada
+5036,EQ-01,2026-10-30 09:00,2026-10-30 12:06,3.1,Preventivo,Rutina Programada,2336.06,1240.0,Téc. Morales,Cerrada
+5037,EQ-03,2026-11-01 07:00,2026-11-01 08:36,1.6, Preventivo ,Rutina Programada,3501.24,640.0,Ing. Ramírez,Cerrada
+5038,EQ-01,2026-07-10 10:00,2026-07-10 10:48,0.8,Predictivo,Inspección / Termografía,0.0,400.0,Ing. Castro,Cerrada
+5039,EQ-04,2026-08-20 16:00,2026-08-20 17:30,1.5,Preventivo,Rutina Programada,3933.22,600.0,Ing. Castro,En Proceso
+5040,EQ-06,2026-09-16 15:00,2026-09-17 04:30,13.5,Correctivo,Sensor / Instrumentación,17433.4,10025.64,Ing. Ramírez,Cerrada
+5041,EQ-07,2026-10-20 11:00,2026-10-20 15:36,4.6,Correctivo,Sobrecalentamiento,9736.99,2867.23,Ing. Castro,Cerrada
+5042,EQ-01,2026-12-06 10:00,2026-12-06 17:48,7.8,Correctivo,Lubricación Deficiente,8220.38,5668.42,Téc. Morales,Cerrada
+5043,EQ-04,2026-11-20 15:00,2026-11-20 18:42,3.7, Preventivo ,Rutina Programada,1221.0,1480.0,Téc. Morales,En Proceso
+5044,EQ-09,2026-08-08 13:00,2026-08-08 16:48,3.8,Preventivo,Rutina Programada,1221.64,1520.0,Téc. Morales,Cerrada
+5045,EQ-05,2026-09-21 08:00,2026-09-21 08:54,0.9,Predictivo,Inspección / Termografía,0.0,450.0,Ing. Ramírez,Cerrada
+5046,EQ-06,2026-07-19 17:00,2026-07-19 19:12,2.2,preventivo,Rutina Programada,1778.18,880.0,Ing. Castro,Cerrada
+5047,EQ-07,2026-09-09 12:00,2026-09-09 15:42,3.7,Correctivo,Sensor / Instrumentación,4704.87,2733.04,Ing. Ramírez,Cerrada
+5048,EQ-03,2026-12-05 06:00,2026-12-05 19:12,13.2,Correctivo,Sensor / Instrumentación,8374.27,7180.11,Téc. Morales,Cerrada
+5049,EQ-07,2026-11-10 13:00,2026-11-10 15:30,2.5,Preventivo,Rutina Programada,821.07,1000.0,Téc. Morales,En Proceso
+5050,EQ-04,2026-08-13 08:00,2026-08-13 12:24,4.4,Preventivo,Rutina Programada,3753.91,1760.0,Téc. Morales,Cerrada
+5051,EQ-06,2026-08-26 13:00,2026-08-26 23:18,10.3,Correctivo,Sensor / Instrumentación,1304.27,6589.36,Ing. Ramírez,Cerrada
+5052,EQ-07,2026-10-06 18:00,2026-10-06 21:30,3.5,Preventivo,Rutina Programada,1807.94,1400.0,Téc. López,Cerrada
+5053,EQ-05,2026-07-19 19:00,2026-07-19 20:42,1.7,Preventivo,Rutina Programada,673.3,680.0,Téc. Morales,Cerrada
+5054,EQ-09,2026-08-18 18:00,2026-08-18 21:54,3.9,Preventivo,Rutina Programada,4053.96,1560.0,Téc. López,Cerrada
+5055,EQ-06,2026-12-22 11:00,2026-12-22 11:36,0.6,Predictivo,Inspección / Termografía,0.0,300.0,Téc. López,Cerrada
+5056,EQ-01,2026-12-28 11:00,2026-12-28 13:12,2.2,Preventivo,Rutina Programada,2786.02,880.0,Téc. Morales,Cerrada
+5057,EQ-07,2026-07-12 23:00,2026-07-13 00:42,1.7,Preventivo,Rutina Programada,1299.25,680.0,Ing. Castro,Cerrada
+5058,EQ-03,2026-11-12 16:00,2026-11-13 03:30,11.5,Correctivo,Falla Eléctrica,14438.49,6947.56,Ing. Castro,Cerrada
+5059,EQ-03,2026-09-04 22:00,2026-09-05 01:00,3.0,Preventivo,Rutina Programada,2240.45,1200.0,Ing. Castro,Cerrada
+5060,EQ-03,2026-12-27 13:00,2026-12-27 13:36,0.6,Predictivo,Inspección / Termografía,0.0,300.0,Ing. Ramírez,Cerrada
+5061,EQ-03,2026-09-24 13:00,2026-09-24 20:30,7.5,Correctivo,Falla Eléctrica,2031.43,3854.27,Ing. Castro,Cerrada
+5062,EQ-02,2026-12-26 17:00,2026-12-26 18:18,1.3,Predictivo,Inspección / Termografía,0.0,650.0,Ing. Ramírez,Cerrada
+5063,EQ-10,2026-08-16 14:00,2026-08-16 15:06,1.1,Predictivo,Inspección / Termografía,0.0,550.0,Ing. Ramírez,Cerrada
+5064,EQ-02,2026-08-05 18:00,2026-08-06 06:54,12.9,Correctivo,Fuga / Sello,12177.82,8231.11,Téc. Morales,Cerrada
+5065,EQ-09,2026-10-20 14:00,2026-10-21 01:06,11.1,Correctivo,Falla Eléctrica,14645.51,6091.14,Ing. Castro,Cerrada
+5066,EQ-10,2026-08-30 16:00,2026-08-30 19:00,3.0,Preventivo,Rutina Programada,1256.38,1200.0,Téc. López,En Proceso
+5067,EQ-01,2026-08-28 12:00,2026-08-28 15:48,3.8,Preventivo,Rutina Programada,736.48,1520.0,Téc. López,Cerrada
+5068,EQ-02,2026-09-10 17:00,2026-09-10 19:00,2.0,Preventivo,Rutina Programada,2117.06,800.0,Téc. López,Cerrada
+5069,EQ-01,2026-08-16 16:00,2026-08-16 16:42,0.7,Predictivo,Inspección / Termografía,0.0,350.0,Ing. Castro,Cerrada
+5070,EQ-03,2026-09-24 14:00,2026-09-24 14:42,0.7,Predictivo,Inspección / Termografía,0.0,350.0,Téc. López,Cerrada
+5071,EQ-04,2026-07-28 14:00,2026-07-29 03:42,13.7,Correctivo,Desgaste Mecánico,9191.5,9172.12,Ing. Castro,Cerrada
+5072,EQ-10,2026-09-12 23:00,2026-09-13 00:12,1.2,Preventivo,Rutina Programada,981.09,480.0,Ing. Ramírez,Cerrada
+5073,EQ-03,2026-07-21 13:00,2026-07-21 14:30,1.5,Predictivo,Inspección / Termografía,0.0,750.0,Ing. Castro,Cerrada
+5074,EQ-02,2026-10-27 19:00,2026-10-27 22:24,3.4,Correctivo,Fuga / Sello,10634.3,2533.84,Téc. López,Cerrada
+5075,EQ-03,2026-11-02 09:00,2026-11-02 13:36,4.6,Correctivo,Fuga / Sello,16181.49,2771.74,Téc. López,Cerrada
+5076,EQ-07,2026-10-04 00:00,2026-10-04 07:36,7.6,Correctivo,Desgaste Mecánico,14722.99,3721.61,Ing. Ramírez,Cerrada
+5077,EQ-05,2026-11-21 23:00,2026-11-22 12:06,13.1,Correctivo,Sensor / Instrumentación,10640.27,8830.09,Ing. Ramírez,Cerrada
+5077,EQ-05,2026-11-21 23:00,2026-11-22 12:06,13.1,Correctivo,Sensor / Instrumentación,10640.27,8830.09,Ing. Ramírez,Cerrada
+5078,EQ-09,2026-07-16 13:00,2026-07-16 19:12,6.2,Correctivo,Sensor / Instrumentación,13872.38,3211.4,Téc. López,Cerrada
+5079,EQ-06,2026-11-17 20:00,2026-11-18 07:48,11.8,Correctivo,Sensor / Instrumentación,7537.08,7318.35,Téc. López,Cerrada
+5080,EQ-06,2026-11-09 18:00,2026-11-10 01:42,7.7,Correctivo,Sobrecalentamiento,9994.18,5205.15,Ing. Castro,Cerrada
+5081,EQ-02,2026-07-30 06:00,2026-07-30 06:36,0.6,Predictivo,Inspección / Termografía,0.0,300.0,Téc. López,Cerrada
+5082,EQ-04,2026-08-26 07:00,2026-08-26 11:30,4.5,Correctivo,Fuga / Sello,17910.91,2365.38,Ing. Castro,Cerrada
+5083,EQ-02,2026-07-09 10:00,2026-07-09 11:06,1.1,Predictivo,Inspección / Termografía,0.0,550.0,Ing. Ramírez,Cerrada
+5084,EQ-07,2026-12-24 10:00,2026-12-24 19:18,9.3,Correctivo,Falla Eléctrica,14160.22,6960.26,Téc. López,Cerrada
+5085,EQ-09,2026-08-20 15:00,2026-08-20 17:30,2.5,preventivo,Rutina Programada,1442.72,1000.0,Téc. Morales,Cerrada
+5086,EQ-08,2026-10-03 16:00,2026-10-04 04:30,12.5,Correctivo,Fuga / Sello,10705.08,6250.37,Téc. López,Cerrada
+5087,EQ-05,2026-11-10 14:00,2026-11-10 16:48,2.8,Preventivo,Rutina Programada,1311.12,1120.0,Ing. Castro,Cerrada
+5088,EQ-01,2026-07-19 20:00,2026-07-19 22:30,2.5,Correctivo,Fuga / Sello,15404.89,1687.55,Téc. Morales,Cerrada
+5089,EQ-05,2026-08-28 06:00,2026-08-28 15:06,9.1,Correctivo,Fuga / Sello,,6754.2,Téc. Morales,Cerrada
+5090,EQ-09,2026-07-18 15:00,2026-07-18 17:48,2.8,Preventivo,Rutina Programada,2319.35,1120.0,Téc. Morales,Cerrada
+5091,EQ-03,2026-10-02 07:00,2026-10-02 14:48,7.8,Correctivo,Fuga / Sello,7460.3,3801.34,Téc. Morales,Cerrada
+5092,EQ-04,2026-08-17 19:00,2026-08-17 21:30,2.5,Preventivo,Rutina Programada,3072.96,1000.0,Ing. Ramírez,En Proceso
+5093,EQ-05,2026-10-06 22:00,2026-10-06 23:00,1.0,Predictivo,Inspección / Termografía,0.0,500.0,Téc. Morales,Cerrada
+5094,EQ-08,2026-10-23 09:00,2026-10-23 09:36,0.6,Predictivo,Inspección / Termografía,0.0,300.0,Téc. López,Cerrada
+5095,EQ-01,2026-09-22 09:00,2026-09-22 16:06,7.1,Correctivo,Fuga / Sello,15175.65,4900.61,Ing. Ramírez,Cerrada
+5096,EQ-01,2026-07-24 10:00,2026-07-24 14:00,4.0,Preventivo,Rutina Programada,3553.52,1600.0,Ing. Ramírez,En Proceso
+5097,EQ-04,2026-12-28 09:00,2026-12-28 14:54,5.9,Correctivo,Desgaste Mecánico,8384.41,3988.8,Téc. López,Cerrada
+5098,EQ-07,2026-08-31 07:00,2026-08-31 18:24,11.4,Correctivo,Sensor / Instrumentación,13366.73,6882.78,Ing. Ramírez,Cerrada
+5099,EQ-09,2026-12-24 13:00,2026-12-24 15:00,2.0,Preventivo,Rutina Programada,1874.5,800.0,Téc. Morales,Cerrada
+5100,EQ-02,2026-10-08 06:00,2026-10-08 08:12,2.2,Preventivo,Rutina Programada,3919.38,880.0,Ing. Castro,Cerrada
+5101,EQ-01,2026-12-16 23:00,2026-12-17 00:24,1.4,Preventivo,Rutina Programada,3025.46,560.0,Ing. Ramírez,Cerrada
+5102,EQ-08,2026-09-28 20:00,2026-09-29 00:48,4.8,Correctivo,Sensor / Instrumentación,8073.8,3207.52,Ing. Castro,Cerrada
+5103,EQ-01,2026-07-22 19:00,2026-07-23 06:24,11.4,Correctivo,Desgaste Mecánico,18274.17,5136.94,Téc. Morales,Cerrada
+5104,EQ-06,2026-08-19 18:00,2026-08-19 20:54,2.9,Preventivo,Rutina Programada,1004.54,1160.0,Ing. Ramírez,Cerrada
+5105,EQ-06,2026-12-08 23:00,2026-12-09 01:30,2.5,Preventivo,Rutina Programada,3543.33,1000.0,Téc. López,Cerrada
+5106,EQ-05,2026-12-09 10:00,2026-12-09 13:00,3.0,Correctivo,Sobrecalentamiento,10582.02,1615.64,Ing. Ramírez,Cerrada
+5107,EQ-08,2026-07-23 22:00,2026-07-24 00:24,2.4,Correctivo,Falla Eléctrica,7491.81,1259.21,Ing. Ramírez,Cerrada
+5108,EQ-07,2026-10-22 12:00,2026-10-22 15:42,3.7,Preventivo,Rutina Programada,3080.03,1480.0,Téc. Morales,Cerrada
+5109,EQ-04,2026-09-16 14:00,2026-09-16 17:54,3.9,Preventivo,Rutina Programada,3826.0,1560.0,Ing. Ramírez,Cerrada
+5110,EQ-03,2026-11-21 16:00,2026-11-21 22:36,6.6,Correctivo,Sobrecalentamiento,15701.34,4588.85,Téc. López,Cerrada
+5111,EQ-09,2026-10-23 22:00,2026-10-24 00:48,2.8,Preventivo,Rutina Programada,4023.45,1120.0,Ing. Ramírez,En Proceso
+5112,EQ-04,2026-09-11 21:00,2026-09-12 07:30,10.5,Correctivo,Sensor / Instrumentación,17537.59,6082.25,Téc. López,En Proceso
+5113,EQ-08,2026-12-20 13:00,2026-12-20 16:00,3.0,Preventivo,Rutina Programada,2988.7,1200.0,Ing. Ramírez,Cerrada
+5114,EQ-08,2026-08-15 16:00,2026-08-15 17:00,1.0,Predictivo,Inspección / Termografía,0.0,500.0,Ing. Ramírez,Cerrada
+5115,EQ-02,2026-08-12 06:00,2026-08-12 07:06,1.1,Predictivo,Inspección / Termografía,0.0,550.0,Ing. Castro,En Proceso
+5116,EQ-01,2026-07-23 14:00,2026-07-23 14:42,0.7,Predictivo,Inspección / Termografía,0.0,350.0,Téc. Morales,Cerrada
+5117,EQ-10,2026-11-20 08:00,2026-11-20 10:12,2.2,Preventivo,Rutina Programada,1898.6,880.0,Téc. López,Cerrada
+5118,EQ-02,2026-11-14 08:00,2026-11-14 09:00,1.0,Predictivo,Inspección / Termografía,0.0,500.0,Téc. Morales,Cerrada
+5119,EQ-03,2026-10-10 06:00,2026-10-10 07:12,1.2,Preventivo,Rutina Programada,2211.49,480.0,Ing. Ramírez,Cerrada
+5120,EQ-04,2026-10-27 14:00,2026-10-27 23:48,9.8,CORRECTIVO,Desgaste Mecánico,17024.96,5630.7,Ing. Ramírez,Cerrada
+5121,EQ-06,2026-10-03 16:00,2026-10-04 05:30,13.5,Correctivo,Desgaste Mecánico,3946.42,8162.44,Téc. López,Cerrada
+5122,EQ-06,2026-12-18 17:00,2026-12-18 18:00,1.0,Predictivo,Inspección / Termografía,0.0,500.0,Téc. López,Cerrada
+5123,EQ-01,2026-12-06 15:00,2026-12-06 18:18,3.3,Correctivo,Fuga / Sello,9412.93,2346.14,Ing. Castro,Cerrada
+5124,EQ-07,2026-08-12 15:00,2026-08-12 19:30,4.5,Preventivo,Rutina Programada,1012.11,1800.0,Ing. Ramírez,Cerrada
+5125,EQ-06,2026-07-10 23:00,2026-07-11 02:24,3.4,Correctivo,Sensor / Instrumentación,10868.5,2508.55,Ing. Ramírez,Cerrada
+5126,EQ-09,2026-10-29 10:00,2026-10-29 11:48,1.8,Preventivo,Rutina Programada,2341.41,720.0,Ing. Ramírez,Cerrada
+5127,EQ-10,2026-08-18 12:00,2026-08-18 15:30,3.5,Preventivo,Rutina Programada,934.15,1400.0,Ing. Ramírez,Cerrada
+5128,EQ-09,2026-08-25 14:00,2026-08-25 15:18,1.3,Preventivo,Rutina Programada,3306.96,520.0,Téc. López,Cerrada
+5129,EQ-10,2026-08-14 06:00,2026-08-14 08:18,2.3,Preventivo,Rutina Programada,2282.48,920.0,Ing. Castro,Cerrada
+5130,EQ-04,2026-08-31 09:00,2026-08-31 10:18,1.3,Predictivo,Inspección / Termografía,0.0,650.0,Téc. López,Cerrada
+5130,EQ-04,2026-08-31 09:00,2026-08-31 10:18,1.3,Predictivo,Inspección / Termografía,0.0,650.0,Téc. López,Cerrada
+5131,EQ-04,2026-09-28 20:00,2026-09-29 02:54,6.9,Correctivo,Sobrecalentamiento,7967.69,4655.64,Téc. Morales,Cerrada
+5132,EQ-07,2026-07-30 21:00,2026-07-31 01:24,4.4,Preventivo,Rutina Programada,3803.75,1760.0,Téc. Morales,Cerrada
+5133,EQ-05,2026-08-22 11:00,2026-08-22 13:36,2.6,Correctivo,Sobrecalentamiento,6674.87,1260.74,Téc. Morales,Cerrada
+5134,EQ-02,2026-12-24 10:00,2026-12-24 19:00,9.0,Correctivo,Lubricación Deficiente,13507.65,4784.57,Téc. López,Cerrada
+5135,EQ-05,2026-07-06 15:00,2026-07-06 19:30,4.5,Correctivo,Fuga / Sello,2986.78,2712.35,Téc. López,Cerrada
+5136,EQ-10,2026-09-22 06:00,2026-09-22 08:24,2.4,PREVENTIVO,Rutina Programada,970.53,960.0,Téc. Morales,Cerrada
+5137,EQ-10,2026-07-10 21:00,2026-07-10 23:48,2.8,Preventivo,Rutina Programada,2626.31,1120.0,Ing. Castro,Cerrada
+5138,EQ-03,2026-07-31 13:00,2026-07-31 21:36,8.6,Correctivo,Desgaste Mecánico,1416.71,4666.07,Ing. Castro,Cerrada
+5139,EQ-01,2026-11-29 22:00,2026-11-30 08:54,10.9,Correctivo,Sobrecalentamiento,17949.71,6264.5,Téc. López,Cerrada
+5140,EQ-07,2026-09-25 15:00,2026-09-25 16:24,1.4,Preventivo,Rutina Programada,1858.44,560.0,Ing. Ramírez,Cerrada
+5141,EQ-08,2026-09-06 15:00,2026-09-06 18:06,3.1,Preventivo,Rutina Programada,1755.2,1240.0,Ing. Castro,En Proceso
+5142,EQ-10,2026-09-02 09:00,2026-09-02 10:36,1.6,Preventivo,Rutina Programada,3416.41,640.0,Téc. López,Cerrada
+5143,EQ-07,2026-08-08 19:00,2026-08-08 20:42,1.7,Preventivo,Rutina Programada,2368.21,680.0,Ing. Castro,Cerrada
+5144,EQ-08,2026-10-12 19:00,2026-10-13 03:54,8.9,Correctivo,Sobrecalentamiento,,4066.04,Ing. Castro,Cerrada
+5145,EQ-08,2026-08-03 11:00,2026-08-03 15:18,4.3,PREVENTIVO,Rutina Programada,1232.39,1720.0,Ing. Ramírez,Cerrada
+5146,EQ-05,2026-11-18 18:00,2026-11-18 21:12,3.2,Correctivo,Sensor / Instrumentación,13700.83,1945.35,Téc. Morales,Cerrada
+5147,EQ-07,2026-12-18 16:00,2026-12-18 20:30,4.5,Correctivo,Fuga / Sello,4290.93,2217.46,Ing. Ramírez,Cerrada
+5148,EQ-04,2026-11-04 23:00,2026-11-05 03:12,4.2,Preventivo,Rutina Programada,3242.75,1680.0,Téc. López,Cerrada
+5149,EQ-03,2026-09-11 08:00,2026-09-11 09:48,1.8,Preventivo,Rutina Programada,1927.25,720.0,Ing. Ramírez,Cerrada
+5150,EQ-10,2026-09-30 21:00,2026-09-30 21:42,0.7,Predictivo,Inspección / Termografía,0.0,350.0,Téc. Morales,Cerrada
+5151,EQ-04,2026-08-22 20:00,2026-08-22 21:42,1.7,Correctivo,Lubricación Deficiente,5676.19,942.9,Ing. Castro,En Proceso
+5152,EQ-08,2026-10-05 08:00,2026-10-05 14:30,6.5,correctivo,Fuga / Sello,5077.43,3457.45,Téc. Morales,Cerrada
+5153,EQ-03,2026-10-28 14:00,2026-10-28 16:12,2.2,Correctivo,Falla Eléctrica,8140.12,1226.62,Téc. López,Cerrada
+5154,EQ-07,2026-12-26 23:00,2026-12-27 09:12,10.2,Correctivo,Falla Eléctrica,4685.78,4644.5,Ing. Castro,Cerrada
+5155,EQ-08,2026-09-15 20:00,2026-09-16 00:30,4.5,Correctivo,Desgaste Mecánico,15641.85,2910.23,Ing. Castro,Cerrada
+5156,EQ-08,2026-08-09 19:00,2026-08-10 00:36,5.6,Correctivo,Desgaste Mecánico,11892.26,3904.97,Ing. Castro,En Proceso
+5157,EQ-07,2026-10-17 08:00,2026-10-17 08:30,0.5,Predictivo,Inspección / Termografía,0.0,250.0,Ing. Castro,Cerrada
+5158,EQ-03,2026-07-21 09:00,2026-07-21 22:06,13.1,Correctivo,Falla Eléctrica,8862.68,7822.84,Téc. Morales,Cerrada
+5159,EQ-02,2026-07-30 19:00,2026-07-31 04:18,9.3,Correctivo,Sensor / Instrumentación,8607.34,5960.54,Ing. Castro,Cerrada
+5160,EQ-05,2026-08-02 19:00,2026-08-02 23:48,4.8,Correctivo,Sobrecalentamiento,13040.62,3508.11,Ing. Castro,Cerrada
+5161,EQ-01,2026-10-17 19:00,2026-10-18 00:54,5.9,Correctivo,Lubricación Deficiente,18433.18,3799.7,Téc. Morales,Cerrada
+5162,EQ-06,2026-08-06 06:00,2026-08-06 06:48,0.8,Predictivo,Inspección / Termografía,0.0,400.0,Téc. Morales,En Proceso
+5163,EQ-02,2026-09-13 17:00,2026-09-14 01:24,8.4,correctivo,Lubricación Deficiente,13599.32,5833.31,Téc. López,Cerrada
+5164,EQ-02,2026-10-05 13:00,2026-10-06 01:54,12.9,CORRECTIVO,Falla Eléctrica,7088.33,8569.15,Téc. Morales,Cerrada
+5165,EQ-10,2026-11-29 00:00,2026-11-29 01:42,1.7,Preventivo,Rutina Programada,1532.1,680.0,Téc. Morales,Cerrada
+5166,EQ-02,2026-07-19 00:00,2026-07-19 07:24,7.4,Correctivo,Desgaste Mecánico,4898.09,4168.4,Téc. Morales,Cerrada
+5167,EQ-01,2026-08-03 08:00,2026-08-03 17:42,9.7,Correctivo,Falla Eléctrica,9033.76,5001.2,Téc. Morales,Cerrada
+5168,EQ-02,2026-10-18 16:00,2026-10-18 19:24,3.4,Correctivo,Fuga / Sello,15595.78,1787.55,Téc. Morales,Cerrada
+5169,EQ-02,2026-12-18 12:00,2026-12-18 16:00,4.0,PREVENTIVO,Rutina Programada,2384.35,1600.0,Téc. Morales,Cerrada
+5170,EQ-03,2026-07-14 16:00,2026-07-14 17:18,1.3,Preventivo,Rutina Programada,2931.69,520.0,Ing. Castro,Cerrada
+5171,EQ-09,2026-07-16 17:00,2026-07-17 04:18,11.3,Correctivo,Falla Eléctrica,8038.2,8356.23,Ing. Ramírez,Cerrada
+5172,EQ-10,2026-07-21 18:00,2026-07-21 19:06,1.1,Predictivo,Inspección / Termografía,0.0,550.0,Téc. López,Cerrada
+5173,EQ-01,2026-07-05 19:00,2026-07-05 21:12,2.2,Preventivo,Rutina Programada,624.99,880.0,Téc. Morales,Cerrada
+5174,EQ-03,2026-12-02 17:00,2026-12-02 19:12,2.2,Correctivo,Lubricación Deficiente,15673.06,1515.83,Téc. López,Cerrada
+5175,EQ-08,2026-09-17 20:00,2026-09-18 01:06,5.1,Correctivo,Desgaste Mecánico,10819.49,2469.53,Ing. Castro,Cerrada
+5176,EQ-06,2026-11-25 23:00,2026-11-26 01:06,2.1,Correctivo,Desgaste Mecánico,7890.42,1486.92,Téc. Morales,Cerrada
+5177,EQ-03,2026-12-02 11:00,2026-12-02 13:54,2.9,Preventivo,Rutina Programada,1746.56,1160.0,Téc. López,Cerrada
+5178,EQ-10,2026-09-07 10:00,2026-09-07 10:54,0.9,Predictivo,Inspección / Termografía,0.0,450.0,Ing. Castro,En Proceso
+5179,EQ-05,2026-09-24 13:00,2026-09-24 20:24,7.4,Correctivo,Fuga / Sello,13324.28,3424.27,Ing. Ramírez,Cerrada
+5180,EQ-04,2026-10-02 16:00,2026-10-02 16:30,0.5,Predictivo,Inspección / Termografía,0.0,250.0,Téc. Morales,Cerrada

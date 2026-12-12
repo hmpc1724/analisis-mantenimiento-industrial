@@ -1,0 +1,17 @@
+{
+  "total_ordenes_unicas": 180,
+  "costo_directo_total": 1534220.6,
+  "costo_paro_total": 3112145.0,
+  "impacto_total_semestre": 4646365.6,
+  "ratio_planificado_ordenes_pct": 52.78,
+  "ratio_reactivo_ordenes_pct": 47.22,
+  "ratio_planificado_gasto_pct": 15.11,
+  "costo_promedio_correctivo": 15322.85,
+  "costo_promedio_preventivo": 3313.31,
+  "backlog": {
+    "ordenes_abiertas": 18,
+    "pct_backlog": 10.0,
+    "horas_estimadas_pendientes": 64.9,
+    "impacto_pendiente": 341978.09
+  }
+}
